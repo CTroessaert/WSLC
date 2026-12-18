@@ -133,7 +133,7 @@ ARG PSMODULE_TEAMS_VERSION=8.0.0
 RUN bash /tmp/build/install-psmodule.sh MicrosoftTeams "${PSMODULE_TEAMS_VERSION}"
 
 # renovate: datasource=nuget depName=PnP.PowerShell registryUrl=https://www.powershellgallery.com/api/v2/
-ARG PSMODULE_PNP_VERSION=3.4.1
+ARG PSMODULE_PNP_VERSION=3.5.0
 RUN bash /tmp/build/install-psmodule.sh PnP.PowerShell "${PSMODULE_PNP_VERSION}"
 
 # Utilisateur non-root (uid 1000) avec sudo sans mot de passe.
