@@ -125,7 +125,7 @@ ARG PSMODULE_GRAPH_VERSION=2.41.1
 RUN bash /tmp/build/install-psmodule.sh Microsoft.Graph "${PSMODULE_GRAPH_VERSION}"
 
 # renovate: datasource=nuget depName=ExchangeOnlineManagement registryUrl=https://www.powershellgallery.com/api/v2/
-ARG PSMODULE_EXO_VERSION=3.10.1
+ARG PSMODULE_EXO_VERSION=3.11.1
 RUN bash /tmp/build/install-psmodule.sh ExchangeOnlineManagement "${PSMODULE_EXO_VERSION}"
 
 # renovate: datasource=nuget depName=MicrosoftTeams registryUrl=https://www.powershellgallery.com/api/v2/
