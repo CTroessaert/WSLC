@@ -121,7 +121,7 @@ ARG PSMODULE_AZ_VERSION=16.4.0
 RUN bash /tmp/build/install-psmodule.sh Az "${PSMODULE_AZ_VERSION}"
 
 # renovate: datasource=nuget depName=Microsoft.Graph registryUrl=https://www.powershellgallery.com/api/v2/
-ARG PSMODULE_GRAPH_VERSION=2.41.1
+ARG PSMODULE_GRAPH_VERSION=2.42.0
 RUN bash /tmp/build/install-psmodule.sh Microsoft.Graph "${PSMODULE_GRAPH_VERSION}"
 
 # renovate: datasource=nuget depName=ExchangeOnlineManagement registryUrl=https://www.powershellgallery.com/api/v2/
