@@ -129,7 +129,7 @@ ARG PSMODULE_EXO_VERSION=3.11.1
 RUN bash /tmp/build/install-psmodule.sh ExchangeOnlineManagement "${PSMODULE_EXO_VERSION}"
 
 # renovate: datasource=nuget depName=MicrosoftTeams registryUrl=https://www.powershellgallery.com/api/v2/
-ARG PSMODULE_TEAMS_VERSION=8.0.0
+ARG PSMODULE_TEAMS_VERSION=8.1.0
 RUN bash /tmp/build/install-psmodule.sh MicrosoftTeams "${PSMODULE_TEAMS_VERSION}"
 
 # renovate: datasource=nuget depName=PnP.PowerShell registryUrl=https://www.powershellgallery.com/api/v2/
