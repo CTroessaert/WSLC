@@ -117,7 +117,7 @@ RUN npm install -g "@pnp/cli-microsoft365@${M365_CLI_VERSION}" \
 # Modules PowerShell (scope AllUsers), une couche par module.
 # Pour ajouter un module : copier un bloc, puis l'ajouter à devbox-versions.
 # renovate: datasource=nuget depName=Az registryUrl=https://www.powershellgallery.com/api/v2/
-ARG PSMODULE_AZ_VERSION=16.5.0
+ARG PSMODULE_AZ_VERSION=17.1.0
 RUN bash /tmp/build/install-psmodule.sh Az "${PSMODULE_AZ_VERSION}"
 
 # renovate: datasource=nuget depName=Microsoft.Graph registryUrl=https://www.powershellgallery.com/api/v2/
